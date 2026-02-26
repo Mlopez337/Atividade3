@@ -1,0 +1,68 @@
+body{
+    font-family: Arial;
+    text-align: center;
+    background: gainsboro;
+}
+.topo{
+    background: #ffe0b3;
+    padding: 80px;
+    border-style: solid;color: blue;
+}
+.topo img{
+    vertical-align: middle;
+    margin: 40px;
+}
+
+.topo h1{
+    display: inline;
+    vertical-align: middle;
+    color:green
+}
+.menu{
+    background: #66ccff;
+    padding: 20px;
+}
+.menu a{
+    font-style: none;
+    color: black;
+    margin: 15px;
+    font-weight: bold;
+}
+p{
+    font-family: Sans-Serif;
+    padding: 20pt;
+    color: navy;
+}
+.contatos{
+    border: 2px dashed red;
+    margin: auto;
+    border-collapse: collapse;
+}
+.contatos th{
+     border: 1px solid gray;
+    padding: 8px 15px;
+    color: red;
+}
+.contatos td{
+    border: 1px solid gray;
+    padding: 8px 15px;
+}
+.fundo{
+    background: #ffe0b3;
+    padding: 5%;
+    margin: 1px;
+} 
+.fundo img{
+vertical-align: middle;
+    margin: 40px;
+}
+.fundo h3{
+    font-family:Comic Sans MS;
+    font-weight: 15pt;
+    display: inline;
+    vertical-align: middle;
+    color:black
+}
+a:hover{
+    color: red;
+}
